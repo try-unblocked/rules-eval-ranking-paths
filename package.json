@@ -1,0 +1,10 @@
+{
+  "name": "rules-eval-ranking-paths",
+  "version": "1.0.0",
+  "description": "Test repo for path-scoped rule ranking evaluation",
+  "scripts": {
+    "lint": "echo 'lint ok'",
+    "test": "echo 'tests ok'",
+    "build": "echo 'build ok'"
+  }
+}
